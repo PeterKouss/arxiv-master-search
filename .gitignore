@@ -1,3 +1,8 @@
+# Ignore files
+test_all_features.py
+test_issues.py
+verify_project.py
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
