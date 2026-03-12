@@ -1,0 +1,8 @@
+{"name": "llm_survey", "query": "large language model survey", "max_results": 30}
+{"name": "transformer_2023", "query": "transformer architecture", "category": "cs.CL", "start_date": "2023-01-01", "max_results": 50}
+{"name": "chain_of_thought", "query": "chain-of-thought reasoning", "category": "cs.AI", "max_results": 40}
+{"name": "bengio_papers", "author": "Bengio, Y", "max_results": 100}
+{"name": "hinton_papers", "author": "Hinton, G", "max_results": 100}
+{"name": "recent_ai", "category": "cs.AI", "start_date": "2024-01-01", "max_results": 100}
+{"name": "cv_deep", "query": "deep learning", "category": "cs.CV", "start_date": "2023-06-01", "max_results": 50}
+{"name": "rl_survey", "query": "reinforcement learning survey", "max_results": 30}
